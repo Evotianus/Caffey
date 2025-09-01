@@ -6,4 +6,5 @@ class AppColors {
   static const Color background = Color(0xFF0e0e11);
   static const Color foreground = Color(0xFFF2d2f35);
   static const Color text = Color(0xFFFFFFFF);
+  static const Color danger = Color(0xFFFda6265);
 }
